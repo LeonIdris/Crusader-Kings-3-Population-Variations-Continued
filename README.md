@@ -2,9 +2,11 @@
 
 ![Population Variations Continued — 1.21 Update](PopulationVariations/thumbnail.png)
 
-**CK3 1.21.1 · v1.0.0** · [Steam 创意工坊 / Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855279045) · [下载 / Download](https://github.com/LeonIdris/Crusader-Kings-3-Population-Variations-Continued/releases/latest/download/PopulationVariations-1.21.1.zip) · [English](#english)
+**CK3 1.21 · v1.0.0** · [Steam 创意工坊 / Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855279045) · [下载 / Download](https://github.com/LeonIdris/Crusader-Kings-3-Population-Variations-Continued/releases/latest/download/PopulationVariations-1.21.zip) · [English](#english)
 
 ## 人物多样化 · 社区续更版
+
+适配 CK3 1.21 系列，实测版本为 1.21.1。
 
 来投奔的老兵少了一只眼，婚配名单上那位才思敏捷的年轻人却天生体弱。面对压力，有人习惯写日记，有人借酒消愁。
 
@@ -25,6 +27,8 @@
 
 ## English
 
+Updated for CK3 1.21. Tested on version 1.21.1.
+
 A veteran arrives at court with one eye. A potential spouse is quick-witted but frail. One guest keeps a journal to cope with stress. Another turns to drink.
 
 This standalone community continuation gives newly generated wanderers, marriage candidates, commoners, soldiers and clergy a wider range of builds, inherited traits, injuries and habits. Existing characters keep their traits.
@@ -38,7 +42,7 @@ Disable the original mod and Population Variations Patch. Choose one installatio
 
 ### Compatibility and known issues
 
-Updated 39 templates for CK3 1.21.1, fixed duplicate rolls, restored negative appearance traits and added age and conflict checks. Mods editing the same peasant, pool repopulation, priest or soldier template files may override these changes.
+Updated 39 templates for CK3 1.21, fixed duplicate rolls, restored negative appearance traits and added age and conflict checks. Mods editing the same peasant, pool repopulation, priest or soldier template files may override these changes.
 
 With Invite Characters, a positive trait roll may have no effect if it duplicates or conflicts with an existing trait. Rarely, a character may have both One-Eyed and Blind.
 
