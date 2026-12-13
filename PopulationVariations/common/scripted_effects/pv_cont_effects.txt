@@ -1,0 +1,239 @@
+﻿# Population Variations Continued | Ketaros rules adapted for CK3 1.21.1
+pv_cont_character = {
+	pv_cont_general = yes
+	pv_cont_positive = yes
+	pv_cont_negative = yes
+}
+
+pv_cont_pool = {
+	# Vanilla already handles loyalty and gluttony.
+	pv_cont_variation = yes
+	pv_cont_positive = yes
+	pv_cont_negative = yes
+}
+
+pv_cont_general = {
+	pv_cont_variation = yes
+	if = {
+		limit = { has_trait = gluttonous }
+		random_list = {
+			60 = { change_current_weight = 150 }
+			30 = { change_current_weight = 100 }
+			10 = { change_current_weight = 50 }
+		}
+	}
+	random_list = {
+		5 = { modifier = { add = 9 culture = { has_cultural_parameter = loyal_trait_more_common } } if = { limit = {  NOR = { has_trait = loyal has_trait = disloyal } } add_trait = loyal } }
+		5 = { modifier = { add = 9 culture = { has_cultural_parameter = disloyal_trait_more_common } } if = { limit = {  NOR = { has_trait = disloyal has_trait = loyal } } add_trait = disloyal } }
+		90 = {  }
+	}
+}
+
+pv_cont_variation = {
+	if = {
+		limit = { age >= 30 }
+		random = {
+			chance = 5
+			random_list = {
+				100 = { if = { limit = {  NOR = { has_trait = one_eyed } } add_trait = one_eyed } }
+				100 = { if = { limit = {  NOR = { has_trait = scarred } } add_trait = scarred } }
+				100 = { if = { limit = {  NOR = { has_trait = one_legged } } add_trait = one_legged } }
+				100 = { if = { limit = {  NOR = { has_trait = disfigured has_trait = beauty_good_1 has_trait = beauty_good_2 has_trait = beauty_good_3 } } add_trait = disfigured } }
+				100 = { if = { limit = {  NOR = { has_trait = deviant } } add_trait = deviant } }
+				100 = { if = { limit = {  NOR = { has_trait = impotent } } add_trait = impotent } }
+				100 = { if = { limit = {  NOR = { has_trait = comfort_eater has_trait = inappetetic } } add_trait = comfort_eater } }
+				100 = { if = { limit = {  NOR = { has_trait = weak has_trait = strong has_trait = physique_good_1 has_trait = physique_good_2 has_trait = physique_good_3 } } add_trait = weak } }
+				100 = { if = { limit = {  NOR = { has_trait = blind } } add_trait = blind } }
+			}
+		}
+		random = {
+			chance = 5
+			random_list = {
+				100 = { if = { limit = {  NOR = { has_trait = confider } } add_trait = confider } }
+				100 = { if = { limit = {  NOR = { has_trait = contrite } } add_trait = contrite } }
+				100 = { if = { limit = {  NOR = { has_trait = drunkard } } add_trait = drunkard } }
+				100 = { if = { limit = {  NOR = { has_trait = fornicator } } add_trait = fornicator } }
+				100 = { if = { limit = {  NOR = { has_trait = flagellant } } add_trait = flagellant } }
+				100 = { if = { limit = { can_be_hashishiyah = yes NOR = { has_trait = hashishiyah } } add_trait = hashishiyah } }
+				100 = { if = { limit = {  NOR = { has_trait = improvident has_trait = profligate } } add_trait = improvident } }
+				100 = { if = { limit = {  NOR = { has_trait = inappetetic has_trait = comfort_eater } } add_trait = inappetetic } }
+				100 = { if = { limit = {  NOR = { has_trait = irritable } } add_trait = irritable } }
+				100 = { if = { limit = {  NOR = { has_trait = journaller } } add_trait = journaller } }
+				100 = { if = { limit = {  NOR = { has_trait = profligate has_trait = improvident } } add_trait = profligate } }
+				100 = { if = { limit = {  NOR = { has_trait = reclusive } } add_trait = reclusive } }
+				100 = { if = { limit = {  NOR = { has_trait = rakish } } add_trait = rakish } }
+				100 = { if = { limit = {  NOR = { has_trait = sodomite } } add_trait = sodomite } }
+				100 = { trigger = { is_male = yes is_adult = yes is_eunuch_trigger = no } add_eunuch_trait_effect = yes }
+			}
+		}
+	}
+	if = {
+		limit = { has_trait = gregarious }
+		random_list = {
+			60 = { change_current_weight = 80 }
+			30 = { change_current_weight = 40 }
+			10 = { change_current_weight = 20 }
+		}
+	}
+	if = {
+		limit = { has_trait = weak }
+		random_list = {
+			60 = { change_current_weight = -50 }
+			30 = { change_current_weight = -30 }
+			10 = { change_current_weight = -20 }
+		}
+	}
+	random = {
+		chance = 5
+		random_list = {
+			100 = { random_list = {
+					100 = { if = { limit = {  NOR = { has_trait = depressed_genetic has_trait = depressed_1 } } add_trait = depressed_genetic } }
+					100 = { if = { limit = {  NOR = { has_trait = depressed_1 has_trait = depressed_genetic } } add_trait = depressed_1 } }
+					} }
+			100 = { random_list = {
+					100 = { if = { limit = {  NOR = { has_trait = lunatic_genetic has_trait = lunatic_1 } } add_trait = lunatic_genetic } }
+					100 = { if = { limit = {  NOR = { has_trait = lunatic_1 has_trait = lunatic_genetic } } add_trait = lunatic_1 } }
+					} }
+			100 = { random_list = {
+					100 = { if = { limit = {  NOR = { has_trait = possessed_genetic has_trait = possessed_1 } } add_trait = possessed_genetic } }
+					100 = { if = { limit = {  NOR = { has_trait = possessed_1 has_trait = possessed_genetic } } add_trait = possessed_1 } }
+					} }
+			100 = { if = { limit = {  NOR = { has_trait = leper } } add_trait = leper } }
+			100 = { if = { limit = { is_adult = yes NOR = { has_trait = great_pox } } add_trait = great_pox } }
+			100 = { if = { limit = { is_adult = yes NOR = { has_trait = lovers_pox } } add_trait = lovers_pox } }
+			100 = { trigger = { is_male = yes is_adult = yes is_eunuch_trigger = no } add_eunuch_trait_effect = yes }
+		}
+	}
+}
+
+pv_cont_positive = {
+	random = {
+		chance = 2
+		if = { limit = {  NOR = { has_trait = strong has_trait = weak has_trait = physique_bad_1 has_trait = physique_bad_2 has_trait = physique_bad_3 } } add_trait = strong }
+	}
+	random = {
+		chance = 2
+		if = { limit = {  NOR = { has_trait = shrewd has_trait = intellect_bad_1 has_trait = intellect_bad_2 has_trait = intellect_bad_3 has_trait = dull } } add_trait = shrewd }
+	}
+	random = {
+		chance = 3
+		if = { limit = { is_adult = yes is_female = yes NOR = { has_trait = fecund has_trait = infertile } } add_trait = fecund }
+	}
+	random = {
+		chance = 3
+		if = { limit = { is_adult = yes NOR = { has_trait = whole_of_body } } add_trait = whole_of_body }
+	}
+	if = {
+		limit = { NOR = { has_trait = intellect_good_1 has_trait = intellect_good_2 has_trait = intellect_good_3 has_trait = intellect_bad_1 has_trait = intellect_bad_2 has_trait = intellect_bad_3 has_trait = dull } }
+		random = {
+			chance = 5
+			random_list = {
+				50 = { add_trait = intellect_good_1 }
+				35 = { add_trait = intellect_good_2 }
+				15 = { add_trait = intellect_good_3 }
+			}
+		}
+	}
+	if = {
+		limit = { NOR = { has_trait = physique_good_1 has_trait = physique_good_2 has_trait = physique_good_3 has_trait = physique_bad_1 has_trait = physique_bad_2 has_trait = physique_bad_3 has_trait = dwarf has_trait = hunchbacked has_trait = weak has_trait = spindly } }
+		random = {
+			chance = 5
+			random_list = {
+				55 = { add_trait = physique_good_1 }
+				35 = { add_trait = physique_good_2 }
+				10 = { add_trait = physique_good_3 }
+			}
+		}
+	}
+	if = {
+		limit = { NOR = { has_trait = beauty_good_1 has_trait = beauty_good_2 has_trait = beauty_good_3 has_trait = beauty_bad_1 has_trait = beauty_bad_2 has_trait = beauty_bad_3 has_trait = disfigured has_trait = albino has_trait = scaly has_trait = dwarf has_trait = giant has_trait = hunchbacked } }
+		random = {
+			chance = 5
+			random_list = {
+				55 = { add_trait = beauty_good_1 }
+				35 = { add_trait = beauty_good_2 }
+				10 = { add_trait = beauty_good_3 }
+			}
+		}
+	}
+}
+
+pv_cont_negative = {
+	random = {
+		chance = 1
+		if = { limit = {  NOR = { has_trait = albino has_trait = beauty_good_1 has_trait = beauty_good_2 has_trait = beauty_good_3 } } add_trait = albino }
+	}
+	random = {
+		chance = 1
+		if = { limit = {  NOR = { has_trait = hunchbacked has_trait = beauty_good_1 has_trait = beauty_good_2 has_trait = beauty_good_3 has_trait = physique_good_1 has_trait = physique_good_2 has_trait = physique_good_3 } } add_trait = hunchbacked }
+	}
+	random = {
+		chance = 1
+		if = { limit = {  NOR = { has_trait = scaly has_trait = beauty_good_1 has_trait = beauty_good_2 has_trait = beauty_good_3 } } add_trait = scaly }
+	}
+	random = {
+		chance = 1
+		if = { limit = {  NOR = { has_trait = clubfooted has_trait = physique_good_1 has_trait = physique_good_2 has_trait = physique_good_3 } } add_trait = clubfooted }
+	}
+	random = {
+		chance = 1
+		if = { limit = {  NOR = { has_trait = lisping } } add_trait = lisping }
+	}
+	random = {
+		chance = 1
+		if = { limit = {  NOR = { has_trait = stuttering } } add_trait = stuttering }
+	}
+	random = {
+		chance = 1
+		if = { limit = {  NOR = { has_trait = wheezing } } add_trait = wheezing }
+	}
+	random = {
+		chance = 1
+		if = { limit = {  NOR = { has_trait = spindly has_trait = physique_good_1 has_trait = physique_good_2 has_trait = physique_good_3 } } add_trait = spindly }
+	}
+	random = {
+		chance = 1
+		if = { limit = {  NOR = { has_trait = bleeder } } add_trait = bleeder }
+	}
+	random = {
+		chance = 3
+		random_list = {
+			100 = { if = { limit = {  NOR = { has_trait = giant has_trait = dwarf has_trait = beauty_good_1 has_trait = beauty_good_2 has_trait = beauty_good_3 } } add_trait = giant } }
+			100 = { if = { limit = {  NOR = { has_trait = dwarf has_trait = giant has_trait = beauty_good_1 has_trait = beauty_good_2 has_trait = beauty_good_3 } } add_trait = dwarf } }
+		}
+	}
+	if = {
+		limit = { NOR = { has_trait = intellect_good_1 has_trait = intellect_good_2 has_trait = intellect_good_3 has_trait = intellect_bad_1 has_trait = intellect_bad_2 has_trait = intellect_bad_3 has_trait = shrewd } }
+		random = {
+			chance = 5
+			random_list = {
+				50 = { add_trait = intellect_bad_1 }
+				35 = { add_trait = intellect_bad_2 }
+				15 = { add_trait = intellect_bad_3 }
+			}
+		}
+	}
+	if = {
+		limit = { NOR = { has_trait = beauty_good_1 has_trait = beauty_good_2 has_trait = beauty_good_3 has_trait = beauty_bad_1 has_trait = beauty_bad_2 has_trait = beauty_bad_3 } }
+		random = {
+			chance = 5
+			random_list = {
+				50 = { add_trait = beauty_bad_1 }
+				35 = { add_trait = beauty_bad_2 }
+				15 = { add_trait = beauty_bad_3 }
+			}
+		}
+	}
+	if = {
+		limit = { NOR = { has_trait = physique_good_1 has_trait = physique_good_2 has_trait = physique_good_3 has_trait = physique_bad_1 has_trait = physique_bad_2 has_trait = physique_bad_3 has_trait = strong } }
+		random = {
+			chance = 5
+			random_list = {
+				50 = { add_trait = physique_bad_1 }
+				35 = { add_trait = physique_bad_2 }
+				15 = { add_trait = physique_bad_3 }
+			}
+		}
+	}
+}
+
