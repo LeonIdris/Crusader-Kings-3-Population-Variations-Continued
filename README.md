@@ -2,53 +2,70 @@
 
 ![Population Variations Continued — 1.21 Update](PopulationVariations/thumbnail.png)
 
-**CK3 1.21 · v1.0.0** · [Steam 创意工坊 / Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855279045) · [下载 / Download](https://github.com/LeonIdris/Crusader-Kings-3-Population-Variations-Continued/releases/latest/download/PopulationVariations-1.21.zip) · [English](#english)
+[Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3855279045) · [GitHub 下载](https://github.com/LeonIdris/Crusader-Kings-3-Population-Variations-Continued/releases/latest) · [English](#english)
 
-## 人物多样化 · 社区续更版
+## 人物多样化
 
-适配 CK3 1.21 系列，实测版本为 1.21.1。
+投奔宫廷的老兵可能带着旧伤，婚配名单里才思敏捷的年轻人也可能天生体弱。面对压力，有人习惯写日记，有人借酒消愁。
 
-来投奔的老兵少了一只眼，婚配名单上那位才思敏捷的年轻人却天生体弱。面对压力，有人习惯写日记，有人借酒消愁。
+本模组为游戏中新生成的流浪者、婚配候选人、平民、士兵和神职人员增加更多样化的特质组合。
 
-本模组让新生成的流浪者、婚配候选人、平民、士兵和神职人员拥有更多体型、遗传特质、旧伤与生活习惯组合。已有角色保留原来的特质。
+- 不同的体型与遗传特质
+- 伤残及健康状况
+- 生活习惯与个人经历
+- 更丰富的正面及负面特质组合
 
-### 安装
+已有角色的特质保持不变。
 
-任选一种方式。请先停用 Ketaros 原版和 Stradit 的补丁。
+## 安装
 
-- **Steam** — 订阅上方工坊条目，在启动器的播放集中启用本模组。
-- **手动安装** — 下载上方 ZIP，解压到 Windows 文档目录下的 `Paradox Interactive\Crusader Kings III\mod`。确保 `PopulationVariations.mod` 和 `PopulationVariations` 文件夹并列，再在启动器中添加并启用。请勿与 Steam 版同时启用。
+适用于 CK3 1.21 系列，可独立运行，无需安装原版模组及旧版兼容补丁。
 
-### 兼容性与已知问题
+**Steam 创意工坊**
 
-本版适配 39 个人物模板，修复部分特质重复抽取和负面容貌分支缺失的问题，并补充年龄与互斥检查。其他模组若修改同一批平民、人物池、神职人员或士兵模板文件，可能覆盖部分改动。
+订阅[创意工坊页面](https://steamcommunity.com/sharedfiles/filedetails/?id=3855279045)，在启动器中启用。
 
-与 Invite Characters 同用时，正面特质可能因重复或互斥而未生效。极少数角色可能同时拥有独眼和失明。
+**手动安装**
+
+下载并解压安装包，将 `PopulationVariations` 文件夹与 `PopulationVariations.mod` 放入以下目录。
+
+```text
+文档\Paradox Interactive\Crusader Kings III\mod
+```
+
+两种安装方式任选其一。
+
+## 兼容性
+
+其他修改相同人物模板的模组可能与本模组发生冲突。
+
+与 Invite Characters 同时使用时，部分随机特质可能因重复或互斥而无法生效。极少数角色可能同时拥有独眼和失明特质。
 
 ## English
 
-Updated for CK3 1.21. Tested on version 1.21.1.
+Population Variations Continued is a standalone community continuation of the original Population Variations mod for Crusader Kings III.
 
-A veteran arrives at court with one eye. A potential spouse is quick-witted but frail. One guest keeps a journal to cope with stress. Another turns to drink.
+It introduces a wider range of physical characteristics, inherited traits, injuries and personal habits to newly generated wanderers, marriage candidates, commoners, soldiers and clergy.
 
-This standalone community continuation gives newly generated wanderers, marriage candidates, commoners, soldiers and clergy a wider range of builds, inherited traits, injuries and habits. Existing characters keep their traits.
+Existing characters retain their original traits.
 
 ### Installation
 
-Disable the original mod and Population Variations Patch. Choose one installation method.
+Compatible with CK3 1.21.
 
-- **Steam** — Subscribe on the Workshop and enable the mod in your launcher playset.
-- **Manual** — Extract the linked release ZIP into `Documents\Paradox Interactive\Crusader Kings III\mod`. The folder `PopulationVariations` and file `PopulationVariations.mod` should sit side by side. Add the mod to your playset and enable it.
+Subscribe through the Steam Workshop or extract the release archive into your CK3 mod directory.
 
-### Compatibility and known issues
+Disable the original Population Variations mod and its compatibility patch before enabling this version.
 
-Updated 39 templates for CK3 1.21, fixed duplicate rolls, restored negative appearance traits and added age and conflict checks. Mods editing the same peasant, pool repopulation, priest or soldier template files may override these changes.
+### Compatibility
 
-With Invite Characters, a positive trait roll may have no effect if it duplicates or conflicts with an existing trait. Rarely, a character may have both One-Eyed and Blind.
+Mods that modify the same character templates may conflict with this mod.
+
+When used alongside Invite Characters, some randomly assigned traits may have no effect due to duplication or incompatibility. In rare cases, a character may receive both One-Eyed and Blind.
 
 ## 致谢 / Credits
 
-- [Ketaros — Population Expanded](https://www.ketaros.com/mods/population-expanded) · 原作 / Original Population Variations
-- [Stradit — Population Variations Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3716219835) · 早期兼容补丁 / Earlier compatibility patch
+- [Ketaros — Population Expanded](https://www.ketaros.com/mods/population-expanded)
+- [Stradit — Population Variations Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3716219835)
 
-本项目由社区独立维护。This is an unofficial community continuation.
+本项目为独立维护的非官方社区续作。
