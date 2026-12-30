@@ -69,3 +69,7 @@ When used alongside Invite Characters, some randomly assigned traits may have no
 - [Stradit — Population Variations Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3716219835)
 
 本项目为独立维护的非官方社区续作。
+
+## 许可协议
+
+[MIT](LICENSE) 仅适用于 LeonIdris 有权独立授权的原创代码和文档。Paradox 的游戏文件、Ketaros 原作、Stradit 补丁及其他第三方内容仍受各自的许可条款约束。
